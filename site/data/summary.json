@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T16:52:43.850778+08:00",
-  "latest_snapshot_date": "2026-11-28",
+  "generated_at": "2026-11-29T16:41:00.013311+08:00",
+  "latest_snapshot_date": "2026-11-29",
   "fund_count": 3,
-  "alert_count": 1,
+  "alert_count": 0,
   "cards": [
     {
       "fund": {
@@ -12,7 +12,7 @@
         "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?FundCode=49YTW",
         "source": "EZMoney"
       },
-      "snapshot_date": "2026-11-28",
+      "snapshot_date": "2026-11-29",
       "holdings_count": 51,
       "summary": {
         "added": 0,
@@ -56,12 +56,12 @@
         "url": "https://www.cathaysite.com.tw/ETF/detail/EEA?tab=etf3",
         "source": "MoneyDJ"
       },
-      "snapshot_date": "2026-11-28",
+      "snapshot_date": "2026-11-29",
       "holdings_count": 51,
       "summary": {
-        "added": 1,
+        "added": 0,
         "removed": 0,
-        "increased": 7,
+        "increased": 0,
         "decreased": 0
       },
       "top_holdings": [
@@ -90,41 +90,7 @@
           "rank": 3
         }
       ],
-      "top_movers": [
-        {
-          "fund_id": "00400A",
-          "stock_code": "2606",
-          "stock_name": "裕民",
-          "weight": "0.330%",
-          "shares": 1441000.0,
-          "shares_diff": 784000.0,
-          "diff_lots": 784,
-          "change_rate": 119.33,
-          "change_type": "increased"
-        },
-        {
-          "fund_id": "00400A",
-          "stock_code": "2881",
-          "stock_name": "富邦金",
-          "weight": "0.640%",
-          "shares": 1314000.0,
-          "shares_diff": 620000.0,
-          "diff_lots": 620,
-          "change_rate": 89.34,
-          "change_type": "increased"
-        },
-        {
-          "fund_id": "00400A",
-          "stock_code": "6285",
-          "stock_name": "啟碁",
-          "weight": "0.250%",
-          "shares": 357000.0,
-          "shares_diff": 211000.0,
-          "diff_lots": 211,
-          "change_rate": 144.52,
-          "change_type": "increased"
-        }
-      ]
+      "top_movers": []
     },
     {
       "fund": {
@@ -134,7 +100,7 @@
         "url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23#stockhold",
         "source": "FH API"
       },
-      "snapshot_date": "2026-11-28",
+      "snapshot_date": "2026-11-29",
       "holdings_count": 50,
       "summary": {
         "added": 0,
@@ -171,84 +137,5 @@
       "top_movers": []
     }
   ],
-  "top_movers": [
-    {
-      "fund_id": "00400A",
-      "stock_code": "2606",
-      "stock_name": "裕民",
-      "weight": "0.330%",
-      "shares": 1441000.0,
-      "shares_diff": 784000.0,
-      "diff_lots": 784,
-      "change_rate": 119.33,
-      "change_type": "increased",
-      "fund_name": "國泰台股動能高息",
-      "snapshot_date": "2026-11-28"
-    },
-    {
-      "fund_id": "00400A",
-      "stock_code": "2881",
-      "stock_name": "富邦金",
-      "weight": "0.640%",
-      "shares": 1314000.0,
-      "shares_diff": 620000.0,
-      "diff_lots": 620,
-      "change_rate": 89.34,
-      "change_type": "increased",
-      "fund_name": "國泰台股動能高息",
-      "snapshot_date": "2026-11-28"
-    },
-    {
-      "fund_id": "00400A",
-      "stock_code": "6285",
-      "stock_name": "啟碁",
-      "weight": "0.250%",
-      "shares": 357000.0,
-      "shares_diff": 211000.0,
-      "diff_lots": 211,
-      "change_rate": 144.52,
-      "change_type": "increased",
-      "fund_name": "國泰台股動能高息",
-      "snapshot_date": "2026-11-28"
-    },
-    {
-      "fund_id": "00400A",
-      "stock_code": "2368",
-      "stock_name": "金像電",
-      "weight": "2.900%",
-      "shares": 898000.0,
-      "shares_diff": 150000.0,
-      "diff_lots": 150,
-      "change_rate": 20.05,
-      "change_type": "increased",
-      "fund_name": "國泰台股動能高息",
-      "snapshot_date": "2026-11-28"
-    },
-    {
-      "fund_id": "00400A",
-      "stock_code": "3665",
-      "stock_name": "貿聯-KY",
-      "weight": "2.810%",
-      "shares": 480000.0,
-      "shares_diff": 82000.0,
-      "diff_lots": 82,
-      "change_rate": 20.6,
-      "change_type": "increased",
-      "fund_name": "國泰台股動能高息",
-      "snapshot_date": "2026-11-28"
-    },
-    {
-      "fund_id": "00400A",
-      "stock_code": "6187",
-      "stock_name": "萬潤",
-      "weight": "1.080%",
-      "shares": 449000.0,
-      "shares_diff": 81000.0,
-      "diff_lots": 81,
-      "change_rate": 22.01,
-      "change_type": "increased",
-      "fund_name": "國泰台股動能高息",
-      "snapshot_date": "2026-11-28"
-    }
-  ]
+  "top_movers": []
 }
