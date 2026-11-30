@@ -7,41 +7,75 @@
       "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?FundCode=49YTW",
       "source": "EZMoney"
     },
-    "snapshot_date": "2026-11-29",
+    "snapshot_date": "2026-11-30",
     "holdings_count": 51,
     "summary": {
-      "added": 0,
-      "removed": 0,
-      "increased": 0,
-      "decreased": 0
+      "added": 1,
+      "removed": 1,
+      "increased": 8,
+      "decreased": 1
     },
     "top_holdings": [
       {
         "code": "2330",
         "name": "台積電",
         "shares": 20216000.0,
-        "weight": "15.850%",
-        "weight_value": 15.85,
+        "weight": "15.800%",
+        "weight_value": 15.8,
         "rank": 1
       },
       {
         "code": "2454",
         "name": "聯發科",
-        "shares": 5861000.0,
-        "weight": "7.760%",
-        "weight_value": 7.76,
+        "shares": 6316000.0,
+        "weight": "8.650%",
+        "weight_value": 8.65,
         "rank": 2
       },
       {
         "code": "3017",
         "name": "奇鋐",
-        "shares": 7542000.0,
-        "weight": "7.610%",
-        "weight_value": 7.61,
+        "shares": 7732000.0,
+        "weight": "8.010%",
+        "weight_value": 8.01,
         "rank": 3
       }
     ],
-    "top_movers": []
+    "top_movers": [
+      {
+        "fund_id": "00981A",
+        "stock_code": "2618",
+        "stock_name": "長榮航",
+        "weight": "0.200%",
+        "shares": 11951000.0,
+        "shares_diff": 2424000.0,
+        "diff_lots": 2424,
+        "change_rate": 25.44,
+        "change_type": "increased"
+      },
+      {
+        "fund_id": "00981A",
+        "stock_code": "3711",
+        "stock_name": "日月光投控",
+        "weight": "4.730%",
+        "shares": 24525000.0,
+        "shares_diff": 2420000.0,
+        "diff_lots": 2420,
+        "change_rate": 10.95,
+        "change_type": "increased"
+      },
+      {
+        "fund_id": "00981A",
+        "stock_code": "6278",
+        "stock_name": "台表科",
+        "weight": "0.100%",
+        "shares": 1531000.0,
+        "shares_diff": 1530000.0,
+        "diff_lots": 1530,
+        "change_rate": 153000.0,
+        "change_type": "increased"
+      }
+    ]
   },
   {
     "fund": {
@@ -51,7 +85,7 @@
       "url": "https://www.cathaysite.com.tw/ETF/detail/EEA?tab=etf3",
       "source": "MoneyDJ"
     },
-    "snapshot_date": "2026-11-29",
+    "snapshot_date": "2026-11-30",
     "holdings_count": 51,
     "summary": {
       "added": 0,
@@ -95,40 +129,74 @@
       "url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23#stockhold",
       "source": "FH API"
     },
-    "snapshot_date": "2026-11-29",
+    "snapshot_date": "2026-11-30",
     "holdings_count": 50,
     "summary": {
       "added": 0,
       "removed": 0,
-      "increased": 0,
-      "decreased": 0
+      "increased": 2,
+      "decreased": 24
     },
     "top_holdings": [
       {
         "code": "2330",
         "name": "台灣積體",
-        "shares": 5100000.0,
-        "weight": "17.402%",
-        "weight_value": 17.402,
+        "shares": 4800000.0,
+        "weight": "16.724%",
+        "weight_value": 16.724,
         "rank": 1
       },
       {
         "code": "2383",
         "name": "台光電子",
         "shares": 1450000.0,
-        "weight": "8.182%",
-        "weight_value": 8.182,
+        "weight": "8.786%",
+        "weight_value": 8.786,
         "rank": 2
       },
       {
         "code": "3017",
         "name": "奇鋐科技",
         "shares": 1800000.0,
-        "weight": "7.903%",
-        "weight_value": 7.903,
+        "weight": "8.307%",
+        "weight_value": 8.307,
         "rank": 3
       }
     ],
-    "top_movers": []
+    "top_movers": [
+      {
+        "fund_id": "00991A",
+        "stock_code": "2885",
+        "stock_name": "元大金融",
+        "weight": "0.235%",
+        "shares": 2400360.0,
+        "shares_diff": -4600000.0,
+        "diff_lots": -4600,
+        "change_rate": -65.71,
+        "change_type": "decreased"
+      },
+      {
+        "fund_id": "00991A",
+        "stock_code": "2891",
+        "stock_name": "中國信託",
+        "weight": "0.231%",
+        "shares": 2200000.0,
+        "shares_diff": -4200000.0,
+        "diff_lots": -4200,
+        "change_rate": -65.62,
+        "change_type": "decreased"
+      },
+      {
+        "fund_id": "00991A",
+        "stock_code": "2882",
+        "stock_name": "國泰金融",
+        "weight": "0.240%",
+        "shares": 1500000.0,
+        "shares_diff": -2800000.0,
+        "diff_lots": -2800,
+        "change_rate": -65.12,
+        "change_type": "decreased"
+      }
+    ]
   }
 ]
