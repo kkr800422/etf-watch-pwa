@@ -93,6 +93,92 @@
           "rank": 10
         }
       ]
+    },
+    {
+      "snapshot_date": "2026-12-03",
+      "holdings_count": 52,
+      "top_holdings": [
+        {
+          "code": "2330",
+          "name": "台積電",
+          "shares": 20216000.0,
+          "weight": "16.320%",
+          "weight_value": 16.32,
+          "rank": 1
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "shares": 6576000.0,
+          "weight": "9.020%",
+          "weight_value": 9.02,
+          "rank": 2
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐",
+          "shares": 7732000.0,
+          "weight": "7.650%",
+          "weight_value": 7.65,
+          "rank": 3
+        },
+        {
+          "code": "2383",
+          "name": "台光電",
+          "shares": 5165000.0,
+          "weight": "7.550%",
+          "weight_value": 7.55,
+          "rank": 4
+        },
+        {
+          "code": "3037",
+          "name": "欣興",
+          "shares": 20432000.0,
+          "weight": "5.420%",
+          "weight_value": 5.42,
+          "rank": 5
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控",
+          "shares": 25561000.0,
+          "weight": "5.040%",
+          "weight_value": 5.04,
+          "rank": 6
+        },
+        {
+          "code": "3653",
+          "name": "健策",
+          "shares": 2639000.0,
+          "weight": "4.750%",
+          "weight_value": 4.75,
+          "rank": 7
+        },
+        {
+          "code": "6223",
+          "name": "旺矽",
+          "shares": 2813000.0,
+          "weight": "4.520%",
+          "weight_value": 4.52,
+          "rank": 8
+        },
+        {
+          "code": "2345",
+          "name": "智邦",
+          "shares": 8056000.0,
+          "weight": "4.490%",
+          "weight_value": 4.49,
+          "rank": 9
+        },
+        {
+          "code": "2308",
+          "name": "台達電",
+          "shares": 8106000.0,
+          "weight": "3.190%",
+          "weight_value": 3.19,
+          "rank": 10
+        }
+      ]
     }
   ]
 }
