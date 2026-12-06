@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T16:58:41.369411+08:00",
-  "latest_snapshot_date": "2026-12-05",
+  "generated_at": "2026-12-06T16:48:33.587498+08:00",
+  "latest_snapshot_date": "2026-12-06",
   "fund_count": 3,
-  "alert_count": 1,
+  "alert_count": 0,
   "cards": [
     {
       "fund": {
@@ -12,13 +12,13 @@
         "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?FundCode=49YTW",
         "source": "EZMoney"
       },
-      "snapshot_date": "2026-12-05",
+      "snapshot_date": "2026-12-06",
       "holdings_count": 51,
       "summary": {
-        "added": 1,
+        "added": 0,
         "removed": 0,
-        "increased": 3,
-        "decreased": 1
+        "increased": 0,
+        "decreased": 0
       },
       "top_holdings": [
         {
@@ -46,40 +46,7 @@
           "rank": 3
         }
       ],
-      "top_movers": [
-        {
-          "fund_id": "00981A",
-          "stock_code": "3711",
-          "stock_name": "日月光投控",
-          "weight": "5.530%",
-          "shares": 27417000.0,
-          "shares_diff": 1856000.0,
-          "diff_lots": 1856,
-          "change_rate": 7.26,
-          "change_type": "increased"
-        },
-        {
-          "fund_id": "00981A",
-          "stock_code": "6669",
-          "stock_name": "緯穎",
-          "weight": "0.850%",
-          "shares": 1582561.0,
-          "shares_diff": -666000.0,
-          "diff_lots": -666,
-          "change_rate": -29.62,
-          "change_type": "decreased"
-        },
-        {
-          "fund_id": "00981A",
-          "stock_code": "2301",
-          "stock_name": "光寶科",
-          "weight": "0.040%",
-          "shares": 592000.0,
-          "change_type": "added",
-          "shares_diff": 592000.0,
-          "diff_lots": 592
-        }
-      ]
+      "top_movers": []
     },
     {
       "fund": {
@@ -89,7 +56,7 @@
         "url": "https://www.cathaysite.com.tw/ETF/detail/EEA?tab=etf3",
         "source": "MoneyDJ"
       },
-      "snapshot_date": "2026-12-05",
+      "snapshot_date": "2026-12-06",
       "holdings_count": 53,
       "summary": {
         "added": 0,
@@ -133,7 +100,7 @@
         "url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23#stockhold",
         "source": "FH API"
       },
-      "snapshot_date": "2026-12-05",
+      "snapshot_date": "2026-12-06",
       "holdings_count": 50,
       "summary": {
         "added": 0,
@@ -170,70 +137,5 @@
       "top_movers": []
     }
   ],
-  "top_movers": [
-    {
-      "fund_id": "00981A",
-      "stock_code": "3711",
-      "stock_name": "日月光投控",
-      "weight": "5.530%",
-      "shares": 27417000.0,
-      "shares_diff": 1856000.0,
-      "diff_lots": 1856,
-      "change_rate": 7.26,
-      "change_type": "increased",
-      "fund_name": "統一台股增長",
-      "snapshot_date": "2026-12-05"
-    },
-    {
-      "fund_id": "00981A",
-      "stock_code": "6669",
-      "stock_name": "緯穎",
-      "weight": "0.850%",
-      "shares": 1582561.0,
-      "shares_diff": -666000.0,
-      "diff_lots": -666,
-      "change_rate": -29.62,
-      "change_type": "decreased",
-      "fund_name": "統一台股增長",
-      "snapshot_date": "2026-12-05"
-    },
-    {
-      "fund_id": "00981A",
-      "stock_code": "2301",
-      "stock_name": "光寶科",
-      "weight": "0.040%",
-      "shares": 592000.0,
-      "change_type": "added",
-      "shares_diff": 592000.0,
-      "diff_lots": 592,
-      "fund_name": "統一台股增長",
-      "snapshot_date": "2026-12-05"
-    },
-    {
-      "fund_id": "00981A",
-      "stock_code": "2449",
-      "stock_name": "京元電子",
-      "weight": "0.560%",
-      "shares": 7956450.0,
-      "shares_diff": 150000.0,
-      "diff_lots": 150,
-      "change_rate": 1.92,
-      "change_type": "increased",
-      "fund_name": "統一台股增長",
-      "snapshot_date": "2026-12-05"
-    },
-    {
-      "fund_id": "00981A",
-      "stock_code": "3443",
-      "stock_name": "創意",
-      "weight": "2.760%",
-      "shares": 1177000.0,
-      "shares_diff": 82000.0,
-      "diff_lots": 82,
-      "change_rate": 7.49,
-      "change_type": "increased",
-      "fund_name": "統一台股增長",
-      "snapshot_date": "2026-12-05"
-    }
-  ]
+  "top_movers": []
 }

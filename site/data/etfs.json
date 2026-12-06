@@ -7,13 +7,13 @@
       "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?FundCode=49YTW",
       "source": "EZMoney"
     },
-    "snapshot_date": "2026-12-05",
+    "snapshot_date": "2026-12-06",
     "holdings_count": 51,
     "summary": {
-      "added": 1,
+      "added": 0,
       "removed": 0,
-      "increased": 3,
-      "decreased": 1
+      "increased": 0,
+      "decreased": 0
     },
     "top_holdings": [
       {
@@ -41,40 +41,7 @@
         "rank": 3
       }
     ],
-    "top_movers": [
-      {
-        "fund_id": "00981A",
-        "stock_code": "3711",
-        "stock_name": "日月光投控",
-        "weight": "5.530%",
-        "shares": 27417000.0,
-        "shares_diff": 1856000.0,
-        "diff_lots": 1856,
-        "change_rate": 7.26,
-        "change_type": "increased"
-      },
-      {
-        "fund_id": "00981A",
-        "stock_code": "6669",
-        "stock_name": "緯穎",
-        "weight": "0.850%",
-        "shares": 1582561.0,
-        "shares_diff": -666000.0,
-        "diff_lots": -666,
-        "change_rate": -29.62,
-        "change_type": "decreased"
-      },
-      {
-        "fund_id": "00981A",
-        "stock_code": "2301",
-        "stock_name": "光寶科",
-        "weight": "0.040%",
-        "shares": 592000.0,
-        "change_type": "added",
-        "shares_diff": 592000.0,
-        "diff_lots": 592
-      }
-    ]
+    "top_movers": []
   },
   {
     "fund": {
@@ -84,7 +51,7 @@
       "url": "https://www.cathaysite.com.tw/ETF/detail/EEA?tab=etf3",
       "source": "MoneyDJ"
     },
-    "snapshot_date": "2026-12-05",
+    "snapshot_date": "2026-12-06",
     "holdings_count": 53,
     "summary": {
       "added": 0,
@@ -128,7 +95,7 @@
       "url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23#stockhold",
       "source": "FH API"
     },
-    "snapshot_date": "2026-12-05",
+    "snapshot_date": "2026-12-06",
     "holdings_count": 50,
     "summary": {
       "added": 0,
