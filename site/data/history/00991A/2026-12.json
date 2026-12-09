@@ -609,6 +609,92 @@
           "rank": 10
         }
       ]
+    },
+    {
+      "snapshot_date": "2026-12-09",
+      "holdings_count": 50,
+      "top_holdings": [
+        {
+          "code": "2330",
+          "name": "台灣積體",
+          "shares": 4000000.0,
+          "weight": "15.138%",
+          "weight_value": 15.138,
+          "rank": 1
+        },
+        {
+          "code": "2383",
+          "name": "台光電子",
+          "shares": 1450000.0,
+          "weight": "10.134%",
+          "weight_value": 10.134,
+          "rank": 2
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐科技",
+          "shares": 1800000.0,
+          "weight": "8.178%",
+          "weight_value": 8.178,
+          "rank": 3
+        },
+        {
+          "code": "2454",
+          "name": "聯發科技",
+          "shares": 1250000.0,
+          "weight": "8.044%",
+          "weight_value": 8.044,
+          "rank": 4
+        },
+        {
+          "code": "3037",
+          "name": "欣興電子",
+          "shares": 5800000.0,
+          "weight": "6.937%",
+          "weight_value": 6.937,
+          "rank": 5
+        },
+        {
+          "code": "1303",
+          "name": "南亞塑膠",
+          "shares": 15000000.0,
+          "weight": "6.400%",
+          "weight_value": 6.4,
+          "rank": 6
+        },
+        {
+          "code": "2059",
+          "name": "川湖科技",
+          "shares": 550000.0,
+          "weight": "6.274%",
+          "weight_value": 6.274,
+          "rank": 7
+        },
+        {
+          "code": "3711",
+          "name": "日月光投",
+          "shares": 4800000.0,
+          "weight": "4.516%",
+          "weight_value": 4.516,
+          "rank": 8
+        },
+        {
+          "code": "3189",
+          "name": "景碩科技",
+          "shares": 5000000.0,
+          "weight": "4.311%",
+          "weight_value": 4.311,
+          "rank": 9
+        },
+        {
+          "code": "8046",
+          "name": "南亞電路",
+          "shares": 3600000.0,
+          "weight": "4.171%",
+          "weight_value": 4.171,
+          "rank": 10
+        }
+      ]
     }
   ]
 }
