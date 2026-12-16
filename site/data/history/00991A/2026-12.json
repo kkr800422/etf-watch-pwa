@@ -1048,80 +1048,80 @@
           "code": "2330",
           "name": "台灣積體",
           "shares": 4000000.0,
-          "weight": "16.282%",
-          "weight_value": 16.282,
+          "weight": "15.787%",
+          "weight_value": 15.787,
           "rank": 1
         },
         {
           "code": "2383",
           "name": "台光電子",
           "shares": 1450000.0,
-          "weight": "10.477%",
-          "weight_value": 10.477,
+          "weight": "10.695%",
+          "weight_value": 10.695,
           "rank": 2
         },
         {
           "code": "2454",
           "name": "聯發科技",
           "shares": 1250000.0,
-          "weight": "8.535%",
-          "weight_value": 8.535,
+          "weight": "8.573%",
+          "weight_value": 8.573,
           "rank": 3
         },
         {
           "code": "3017",
           "name": "奇鋐科技",
           "shares": 1800000.0,
-          "weight": "8.078%",
-          "weight_value": 8.078,
+          "weight": "8.300%",
+          "weight_value": 8.3,
           "rank": 4
         },
         {
           "code": "3037",
           "name": "欣興電子",
           "shares": 5800000.0,
-          "weight": "6.658%",
-          "weight_value": 6.658,
+          "weight": "6.766%",
+          "weight_value": 6.766,
           "rank": 5
         },
         {
           "code": "2059",
           "name": "川湖科技",
           "shares": 550000.0,
-          "weight": "6.202%",
-          "weight_value": 6.202,
+          "weight": "6.072%",
+          "weight_value": 6.072,
           "rank": 6
         },
         {
           "code": "1303",
           "name": "南亞塑膠",
           "shares": 15000000.0,
-          "weight": "5.694%",
-          "weight_value": 5.694,
+          "weight": "5.744%",
+          "weight_value": 5.744,
           "rank": 7
+        },
+        {
+          "code": "3653",
+          "name": "健策精密",
+          "shares": 480000.0,
+          "weight": "4.694%",
+          "weight_value": 4.694,
+          "rank": 8
+        },
+        {
+          "code": "2345",
+          "name": "智邦科技",
+          "shares": 1400000.0,
+          "weight": "4.650%",
+          "weight_value": 4.65,
+          "rank": 9
         },
         {
           "code": "3711",
           "name": "日月光投",
           "shares": 4800000.0,
-          "weight": "4.714%",
-          "weight_value": 4.714,
-          "rank": 8
-        },
-        {
-          "code": "3653",
-          "name": "健策精密",
-          "shares": 470000.0,
-          "weight": "4.592%",
-          "weight_value": 4.592,
-          "rank": 9
-        },
-        {
-          "code": "2345",
-          "name": "智邦科技",
-          "shares": 1300000.0,
-          "weight": "4.194%",
-          "weight_value": 4.194,
+          "weight": "4.614%",
+          "weight_value": 4.614,
           "rank": 10
         }
       ]

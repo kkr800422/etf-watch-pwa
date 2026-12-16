@@ -1042,86 +1042,86 @@
     },
     {
       "snapshot_date": "2026-12-16",
-      "holdings_count": 52,
+      "holdings_count": 51,
       "top_holdings": [
         {
           "code": "2330",
           "name": "台積電",
           "shares": 1378000.0,
-          "weight": "10.830%",
-          "weight_value": 10.83,
+          "weight": "10.520%",
+          "weight_value": 10.52,
           "rank": 1
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "shares": 567000.0,
-          "weight": "7.470%",
-          "weight_value": 7.47,
+          "shares": 601000.0,
+          "weight": "7.970%",
+          "weight_value": 7.97,
           "rank": 2
         },
         {
           "code": "2383",
           "name": "台光電",
           "shares": 467000.0,
-          "weight": "6.510%",
-          "weight_value": 6.51,
+          "weight": "6.660%",
+          "weight_value": 6.66,
           "rank": 3
         },
         {
           "code": "3653",
           "name": "健策",
           "shares": 258000.0,
-          "weight": "4.860%",
-          "weight_value": 4.86,
+          "weight": "4.880%",
+          "weight_value": 4.88,
           "rank": 4
-        },
-        {
-          "code": "3044",
-          "name": "健鼎",
-          "shares": 2489000.0,
-          "weight": "4.640%",
-          "weight_value": 4.64,
-          "rank": 5
         },
         {
           "code": "3017",
           "name": "奇鋐",
           "shares": 532000.0,
-          "weight": "4.610%",
-          "weight_value": 4.61,
+          "weight": "4.740%",
+          "weight_value": 4.74,
+          "rank": 5
+        },
+        {
+          "code": "3044",
+          "name": "健鼎",
+          "shares": 2489000.0,
+          "weight": "4.660%",
+          "weight_value": 4.66,
           "rank": 6
         },
         {
           "code": "3661",
           "name": "世芯-KY",
           "shares": 272000.0,
-          "weight": "4.370%",
-          "weight_value": 4.37,
+          "weight": "4.620%",
+          "weight_value": 4.62,
           "rank": 7
         },
         {
           "code": "2059",
           "name": "川湖",
           "shares": 184000.0,
-          "weight": "4.000%",
-          "weight_value": 4.0,
+          "weight": "3.930%",
+          "weight_value": 3.93,
           "rank": 8
-        },
-        {
-          "code": "3037",
-          "name": "欣興",
-          "shares": 1486000.0,
-          "weight": "3.290%",
-          "weight_value": 3.29,
-          "rank": 9
         },
         {
           "code": "5274",
           "name": "信驊",
           "shares": 76400.0,
-          "weight": "3.180%",
-          "weight_value": 3.18,
+          "weight": "3.370%",
+          "weight_value": 3.37,
+          "rank": 9
+        },
+        {
+          "code": "2345",
+          "name": "智邦",
+          "shares": 425000.0,
+          "weight": "2.730%",
+          "weight_value": 2.73,
           "rank": 10
         }
       ]
