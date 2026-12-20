@@ -1383,6 +1383,92 @@
           "rank": 10
         }
       ]
+    },
+    {
+      "snapshot_date": "2026-12-20",
+      "holdings_count": 54,
+      "top_holdings": [
+        {
+          "code": "2330",
+          "name": "台積電",
+          "shares": 1378000.0,
+          "weight": "10.680%",
+          "weight_value": 10.68,
+          "rank": 1
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "shares": 601000.0,
+          "weight": "7.960%",
+          "weight_value": 7.96,
+          "rank": 2
+        },
+        {
+          "code": "2383",
+          "name": "台光電",
+          "shares": 467000.0,
+          "weight": "6.440%",
+          "weight_value": 6.44,
+          "rank": 3
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐",
+          "shares": 582000.0,
+          "weight": "5.320%",
+          "weight_value": 5.32,
+          "rank": 4
+        },
+        {
+          "code": "3653",
+          "name": "健策",
+          "shares": 258000.0,
+          "weight": "5.110%",
+          "weight_value": 5.11,
+          "rank": 5
+        },
+        {
+          "code": "3044",
+          "name": "健鼎",
+          "shares": 2489000.0,
+          "weight": "4.760%",
+          "weight_value": 4.76,
+          "rank": 6
+        },
+        {
+          "code": "3661",
+          "name": "世芯-KY",
+          "shares": 272000.0,
+          "weight": "4.550%",
+          "weight_value": 4.55,
+          "rank": 7
+        },
+        {
+          "code": "2059",
+          "name": "川湖",
+          "shares": 184000.0,
+          "weight": "3.930%",
+          "weight_value": 3.93,
+          "rank": 8
+        },
+        {
+          "code": "5274",
+          "name": "信驊",
+          "shares": 76400.0,
+          "weight": "3.470%",
+          "weight_value": 3.47,
+          "rank": 9
+        },
+        {
+          "code": "2345",
+          "name": "智邦",
+          "shares": 498000.0,
+          "weight": "3.340%",
+          "weight_value": 3.34,
+          "rank": 10
+        }
+      ]
     }
   ]
 }
