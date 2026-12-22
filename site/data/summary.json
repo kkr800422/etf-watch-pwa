@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T15:11:39.009184+08:00",
-  "latest_snapshot_date": "2026-12-21",
+  "generated_at": "2026-12-22T15:29:40.657836+08:00",
+  "latest_snapshot_date": "2026-12-22",
   "fund_count": 3,
-  "alert_count": 0,
+  "alert_count": 3,
   "cards": [
     {
       "fund": {
@@ -12,41 +12,74 @@
         "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?FundCode=49YTW",
         "source": "EZMoney"
       },
-      "snapshot_date": "2026-12-21",
-      "holdings_count": 50,
+      "snapshot_date": "2026-12-22",
+      "holdings_count": 51,
       "summary": {
-        "added": 0,
+        "added": 1,
         "removed": 0,
-        "increased": 0,
-        "decreased": 0
+        "increased": 3,
+        "decreased": 1
       },
       "top_holdings": [
         {
           "code": "2330",
           "name": "台積電",
           "shares": 20216000.0,
-          "weight": "17.010%",
-          "weight_value": 17.01,
+          "weight": "17.370%",
+          "weight_value": 17.37,
           "rank": 1
         },
         {
           "code": "2383",
           "name": "台光電",
           "shares": 5432000.0,
-          "weight": "8.130%",
-          "weight_value": 8.13,
+          "weight": "7.920%",
+          "weight_value": 7.92,
           "rank": 2
         },
         {
           "code": "3017",
           "name": "奇鋐",
           "shares": 7732000.0,
-          "weight": "7.670%",
-          "weight_value": 7.67,
+          "weight": "7.520%",
+          "weight_value": 7.52,
           "rank": 3
         }
       ],
-      "top_movers": []
+      "top_movers": [
+        {
+          "fund_id": "00981A",
+          "stock_code": "2618",
+          "stock_name": "長榮航",
+          "weight": "0.320%",
+          "shares": 16951000.0,
+          "shares_diff": 3000000.0,
+          "diff_lots": 3000,
+          "change_rate": 21.5,
+          "change_type": "increased"
+        },
+        {
+          "fund_id": "00981A",
+          "stock_code": "2049",
+          "stock_name": "上銀",
+          "weight": "0.050%",
+          "shares": 350000.0,
+          "change_type": "added",
+          "shares_diff": 350000.0,
+          "diff_lots": 350
+        },
+        {
+          "fund_id": "00981A",
+          "stock_code": "6669",
+          "stock_name": "緯穎",
+          "weight": "2.560%",
+          "shares": 3897561.0,
+          "shares_diff": 323000.0,
+          "diff_lots": 323,
+          "change_rate": 9.04,
+          "change_type": "increased"
+        }
+      ]
     },
     {
       "fund": {
@@ -56,12 +89,12 @@
         "url": "https://www.cathaysite.com.tw/ETF/detail/EEA?tab=etf3",
         "source": "MoneyDJ"
       },
-      "snapshot_date": "2026-12-21",
-      "holdings_count": 54,
+      "snapshot_date": "2026-12-22",
+      "holdings_count": 55,
       "summary": {
-        "added": 0,
+        "added": 1,
         "removed": 0,
-        "increased": 0,
+        "increased": 2,
         "decreased": 0
       },
       "top_holdings": [
@@ -69,28 +102,61 @@
           "code": "2330",
           "name": "台積電",
           "shares": 1378000.0,
-          "weight": "10.680%",
-          "weight_value": 10.68,
+          "weight": "10.930%",
+          "weight_value": 10.93,
           "rank": 1
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "shares": 601000.0,
-          "weight": "7.960%",
-          "weight_value": 7.96,
+          "shares": 604000.0,
+          "weight": "8.360%",
+          "weight_value": 8.36,
           "rank": 2
         },
         {
           "code": "2383",
           "name": "台光電",
           "shares": 467000.0,
-          "weight": "6.440%",
-          "weight_value": 6.44,
+          "weight": "6.280%",
+          "weight_value": 6.28,
           "rank": 3
         }
       ],
-      "top_movers": []
+      "top_movers": [
+        {
+          "fund_id": "00400A",
+          "stock_code": "2891",
+          "stock_name": "中信金",
+          "weight": "0.800%",
+          "shares": 4012000.0,
+          "shares_diff": 2362000.0,
+          "diff_lots": 2362,
+          "change_rate": 143.15,
+          "change_type": "increased"
+        },
+        {
+          "fund_id": "00400A",
+          "stock_code": "2308",
+          "stock_name": "台達電",
+          "weight": "1.420%",
+          "shares": 355000.0,
+          "change_type": "added",
+          "shares_diff": 355000.0,
+          "diff_lots": 355
+        },
+        {
+          "fund_id": "00400A",
+          "stock_code": "2454",
+          "stock_name": "聯發科",
+          "weight": "8.360%",
+          "shares": 604000.0,
+          "shares_diff": 3000.0,
+          "diff_lots": 3,
+          "change_rate": 0.5,
+          "change_type": "increased"
+        }
+      ]
     },
     {
       "fund": {
@@ -100,42 +166,205 @@
         "url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23#stockhold",
         "source": "FH API"
       },
-      "snapshot_date": "2026-12-21",
+      "snapshot_date": "2026-12-22",
       "holdings_count": 50,
       "summary": {
         "added": 0,
         "removed": 0,
-        "increased": 0,
-        "decreased": 0
+        "increased": 2,
+        "decreased": 1
       },
       "top_holdings": [
         {
           "code": "2330",
           "name": "台灣積體",
           "shares": 4000000.0,
-          "weight": "15.991%",
-          "weight_value": 15.991,
+          "weight": "16.318%",
+          "weight_value": 16.318,
           "rank": 1
         },
         {
           "code": "2383",
           "name": "台光電子",
           "shares": 1450000.0,
-          "weight": "10.311%",
-          "weight_value": 10.311,
+          "weight": "10.039%",
+          "weight_value": 10.039,
           "rank": 2
         },
         {
           "code": "2454",
           "name": "聯發科技",
           "shares": 1250000.0,
-          "weight": "8.536%",
-          "weight_value": 8.536,
+          "weight": "8.898%",
+          "weight_value": 8.898,
           "rank": 3
         }
       ],
-      "top_movers": []
+      "top_movers": [
+        {
+          "fund_id": "00991A",
+          "stock_code": "2308",
+          "stock_name": "台達電子",
+          "weight": "0.002%",
+          "shares": 1000.0,
+          "shares_diff": -149000.0,
+          "diff_lots": -149,
+          "change_rate": -99.33,
+          "change_type": "decreased"
+        },
+        {
+          "fund_id": "00991A",
+          "stock_code": "2345",
+          "stock_name": "智邦科技",
+          "weight": "4.959%",
+          "shares": 1450000.0,
+          "shares_diff": 50000.0,
+          "diff_lots": 50,
+          "change_rate": 3.57,
+          "change_type": "increased"
+        },
+        {
+          "fund_id": "00991A",
+          "stock_code": "2395",
+          "stock_name": "研華股份",
+          "weight": "1.030%",
+          "shares": 650000.0,
+          "shares_diff": 50000.0,
+          "diff_lots": 50,
+          "change_rate": 8.33,
+          "change_type": "increased"
+        }
+      ]
     }
   ],
-  "top_movers": []
+  "top_movers": [
+    {
+      "fund_id": "00981A",
+      "stock_code": "2618",
+      "stock_name": "長榮航",
+      "weight": "0.320%",
+      "shares": 16951000.0,
+      "shares_diff": 3000000.0,
+      "diff_lots": 3000,
+      "change_rate": 21.5,
+      "change_type": "increased",
+      "fund_name": "統一台股增長",
+      "snapshot_date": "2026-12-22"
+    },
+    {
+      "fund_id": "00400A",
+      "stock_code": "2891",
+      "stock_name": "中信金",
+      "weight": "0.800%",
+      "shares": 4012000.0,
+      "shares_diff": 2362000.0,
+      "diff_lots": 2362,
+      "change_rate": 143.15,
+      "change_type": "increased",
+      "fund_name": "國泰台股動能高息",
+      "snapshot_date": "2026-12-22"
+    },
+    {
+      "fund_id": "00400A",
+      "stock_code": "2308",
+      "stock_name": "台達電",
+      "weight": "1.420%",
+      "shares": 355000.0,
+      "change_type": "added",
+      "shares_diff": 355000.0,
+      "diff_lots": 355,
+      "fund_name": "國泰台股動能高息",
+      "snapshot_date": "2026-12-22"
+    },
+    {
+      "fund_id": "00981A",
+      "stock_code": "2049",
+      "stock_name": "上銀",
+      "weight": "0.050%",
+      "shares": 350000.0,
+      "change_type": "added",
+      "shares_diff": 350000.0,
+      "diff_lots": 350,
+      "fund_name": "統一台股增長",
+      "snapshot_date": "2026-12-22"
+    },
+    {
+      "fund_id": "00981A",
+      "stock_code": "6669",
+      "stock_name": "緯穎",
+      "weight": "2.560%",
+      "shares": 3897561.0,
+      "shares_diff": 323000.0,
+      "diff_lots": 323,
+      "change_rate": 9.04,
+      "change_type": "increased",
+      "fund_name": "統一台股增長",
+      "snapshot_date": "2026-12-22"
+    },
+    {
+      "fund_id": "00981A",
+      "stock_code": "8358",
+      "stock_name": "金居",
+      "weight": "0.040%",
+      "shares": 354000.0,
+      "shares_diff": -300000.0,
+      "diff_lots": -300,
+      "change_rate": -45.87,
+      "change_type": "decreased",
+      "fund_name": "統一台股增長",
+      "snapshot_date": "2026-12-22"
+    },
+    {
+      "fund_id": "00991A",
+      "stock_code": "2308",
+      "stock_name": "台達電子",
+      "weight": "0.002%",
+      "shares": 1000.0,
+      "shares_diff": -149000.0,
+      "diff_lots": -149,
+      "change_rate": -99.33,
+      "change_type": "decreased",
+      "fund_name": "復華台灣未來50",
+      "snapshot_date": "2026-12-22"
+    },
+    {
+      "fund_id": "00981A",
+      "stock_code": "1590",
+      "stock_name": "亞德客-KY",
+      "weight": "0.060%",
+      "shares": 158000.0,
+      "shares_diff": 80000.0,
+      "diff_lots": 80,
+      "change_rate": 102.56,
+      "change_type": "increased",
+      "fund_name": "統一台股增長",
+      "snapshot_date": "2026-12-22"
+    },
+    {
+      "fund_id": "00991A",
+      "stock_code": "2345",
+      "stock_name": "智邦科技",
+      "weight": "4.959%",
+      "shares": 1450000.0,
+      "shares_diff": 50000.0,
+      "diff_lots": 50,
+      "change_rate": 3.57,
+      "change_type": "increased",
+      "fund_name": "復華台灣未來50",
+      "snapshot_date": "2026-12-22"
+    },
+    {
+      "fund_id": "00991A",
+      "stock_code": "2395",
+      "stock_name": "研華股份",
+      "weight": "1.030%",
+      "shares": 650000.0,
+      "shares_diff": 50000.0,
+      "diff_lots": 50,
+      "change_rate": 8.33,
+      "change_type": "increased",
+      "fund_name": "復華台灣未來50",
+      "snapshot_date": "2026-12-22"
+    }
+  ]
 }
