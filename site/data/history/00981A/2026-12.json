@@ -1727,6 +1727,92 @@
           "rank": 10
         }
       ]
+    },
+    {
+      "snapshot_date": "2026-12-24",
+      "holdings_count": 52,
+      "top_holdings": [
+        {
+          "code": "2330",
+          "name": "台積電",
+          "shares": 20216000.0,
+          "weight": "18.390%",
+          "weight_value": 18.39,
+          "rank": 1
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "shares": 4793000.0,
+          "weight": "7.410%",
+          "weight_value": 7.41,
+          "rank": 2
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐",
+          "shares": 7732000.0,
+          "weight": "7.200%",
+          "weight_value": 7.2,
+          "rank": 3
+        },
+        {
+          "code": "2383",
+          "name": "台光電",
+          "shares": 4959000.0,
+          "weight": "6.750%",
+          "weight_value": 6.75,
+          "rank": 4
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控",
+          "shares": 27417000.0,
+          "weight": "6.000%",
+          "weight_value": 6.0,
+          "rank": 5
+        },
+        {
+          "code": "2345",
+          "name": "智邦",
+          "shares": 8132000.0,
+          "weight": "5.350%",
+          "weight_value": 5.35,
+          "rank": 6
+        },
+        {
+          "code": "3653",
+          "name": "健策",
+          "shares": 2689000.0,
+          "weight": "5.310%",
+          "weight_value": 5.31,
+          "rank": 7
+        },
+        {
+          "code": "3037",
+          "name": "欣興",
+          "shares": 20843000.0,
+          "weight": "4.880%",
+          "weight_value": 4.88,
+          "rank": 8
+        },
+        {
+          "code": "6223",
+          "name": "旺矽",
+          "shares": 2813000.0,
+          "weight": "3.680%",
+          "weight_value": 3.68,
+          "rank": 9
+        },
+        {
+          "code": "2308",
+          "name": "台達電",
+          "shares": 8106000.0,
+          "weight": "3.530%",
+          "weight_value": 3.53,
+          "rank": 10
+        }
+      ]
     }
   ]
 }
