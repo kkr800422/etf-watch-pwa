@@ -7,13 +7,13 @@
       "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?FundCode=49YTW",
       "source": "EZMoney"
     },
-    "snapshot_date": "2026-12-25",
+    "snapshot_date": "2026-12-26",
     "holdings_count": 50,
     "summary": {
       "added": 0,
-      "removed": 2,
-      "increased": 2,
-      "decreased": 1
+      "removed": 0,
+      "increased": 0,
+      "decreased": 0
     },
     "top_holdings": [
       {
@@ -41,41 +41,7 @@
         "rank": 3
       }
     ],
-    "top_movers": [
-      {
-        "fund_id": "00981A",
-        "stock_code": "2303",
-        "stock_name": "聯電",
-        "weight": "1.380%",
-        "shares": 39621000.0,
-        "shares_diff": -4403000.0,
-        "diff_lots": -4403,
-        "change_rate": -10.0,
-        "change_type": "decreased"
-      },
-      {
-        "fund_id": "00981A",
-        "stock_code": "2301",
-        "stock_name": "光寶科",
-        "weight": "0.150%",
-        "shares": 1692000.0,
-        "shares_diff": 1100000.0,
-        "diff_lots": 1100,
-        "change_rate": 185.81,
-        "change_type": "increased"
-      },
-      {
-        "fund_id": "00981A",
-        "stock_code": "6669",
-        "stock_name": "緯穎",
-        "weight": "2.860%",
-        "shares": 4027561.0,
-        "shares_diff": 130000.0,
-        "diff_lots": 130,
-        "change_rate": 3.34,
-        "change_type": "increased"
-      }
-    ]
+    "top_movers": []
   },
   {
     "fund": {
@@ -85,7 +51,7 @@
       "url": "https://www.cathaysite.com.tw/ETF/detail/EEA?tab=etf3",
       "source": "MoneyDJ"
     },
-    "snapshot_date": "2026-12-25",
+    "snapshot_date": "2026-12-26",
     "holdings_count": 55,
     "summary": {
       "added": 0,
@@ -129,12 +95,12 @@
       "url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23#stockhold",
       "source": "FH API"
     },
-    "snapshot_date": "2026-12-25",
+    "snapshot_date": "2026-12-26",
     "holdings_count": 50,
     "summary": {
       "added": 0,
       "removed": 0,
-      "increased": 2,
+      "increased": 0,
       "decreased": 0
     },
     "top_holdings": [
@@ -163,29 +129,6 @@
         "rank": 3
       }
     ],
-    "top_movers": [
-      {
-        "fund_id": "00991A",
-        "stock_code": "2313",
-        "stock_name": "華通電腦",
-        "weight": "2.183%",
-        "shares": 6000000.0,
-        "shares_diff": 500000.0,
-        "diff_lots": 500,
-        "change_rate": 9.09,
-        "change_type": "increased"
-      },
-      {
-        "fund_id": "00991A",
-        "stock_code": "3529",
-        "stock_name": "力旺電子",
-        "weight": "2.917%",
-        "shares": 390000.0,
-        "shares_diff": 20000.0,
-        "diff_lots": 20,
-        "change_rate": 5.41,
-        "change_type": "increased"
-      }
-    ]
+    "top_movers": []
   }
 ]
