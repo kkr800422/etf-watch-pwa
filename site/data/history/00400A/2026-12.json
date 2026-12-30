@@ -2243,6 +2243,92 @@
           "rank": 10
         }
       ]
+    },
+    {
+      "snapshot_date": "2026-12-30",
+      "holdings_count": 55,
+      "top_holdings": [
+        {
+          "code": "2330",
+          "name": "台積電",
+          "shares": 1378000.0,
+          "weight": "11.060%",
+          "weight_value": 11.06,
+          "rank": 1
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "shares": 604000.0,
+          "weight": "8.330%",
+          "weight_value": 8.33,
+          "rank": 2
+        },
+        {
+          "code": "2383",
+          "name": "台光電",
+          "shares": 467000.0,
+          "weight": "6.070%",
+          "weight_value": 6.07,
+          "rank": 3
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐",
+          "shares": 582000.0,
+          "weight": "5.480%",
+          "weight_value": 5.48,
+          "rank": 4
+        },
+        {
+          "code": "3653",
+          "name": "健策",
+          "shares": 258000.0,
+          "weight": "5.340%",
+          "weight_value": 5.34,
+          "rank": 5
+        },
+        {
+          "code": "3044",
+          "name": "健鼎",
+          "shares": 2489000.0,
+          "weight": "4.660%",
+          "weight_value": 4.66,
+          "rank": 6
+        },
+        {
+          "code": "2059",
+          "name": "川湖",
+          "shares": 184000.0,
+          "weight": "4.460%",
+          "weight_value": 4.46,
+          "rank": 7
+        },
+        {
+          "code": "3661",
+          "name": "世芯-KY",
+          "shares": 272000.0,
+          "weight": "3.930%",
+          "weight_value": 3.93,
+          "rank": 8
+        },
+        {
+          "code": "2345",
+          "name": "智邦",
+          "shares": 498000.0,
+          "weight": "3.190%",
+          "weight_value": 3.19,
+          "rank": 9
+        },
+        {
+          "code": "3529",
+          "name": "力旺",
+          "shares": 204000.0,
+          "weight": "3.050%",
+          "weight_value": 3.05,
+          "rank": 10
+        }
+      ]
     }
   ]
 }
