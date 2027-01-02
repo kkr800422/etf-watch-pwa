@@ -7,12 +7,12 @@
       "url": "https://www.ezmoney.com.tw/ETF/Fund/Info?FundCode=49YTW",
       "source": "EZMoney"
     },
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "holdings_count": 50,
     "summary": {
       "added": 0,
       "removed": 0,
-      "increased": 2,
+      "increased": 0,
       "decreased": 0
     },
     "top_holdings": [
@@ -41,30 +41,7 @@
         "rank": 3
       }
     ],
-    "top_movers": [
-      {
-        "fund_id": "00981A",
-        "stock_code": "2301",
-        "stock_name": "光寶科",
-        "weight": "0.350%",
-        "shares": 3676000.0,
-        "shares_diff": 990000.0,
-        "diff_lots": 990,
-        "change_rate": 36.86,
-        "change_type": "increased"
-      },
-      {
-        "fund_id": "00981A",
-        "stock_code": "1319",
-        "stock_name": "東陽",
-        "weight": "0.040%",
-        "shares": 1120000.0,
-        "shares_diff": 320000.0,
-        "diff_lots": 320,
-        "change_rate": 40.0,
-        "change_type": "increased"
-      }
-    ]
+    "top_movers": []
   },
   {
     "fund": {
@@ -74,13 +51,13 @@
       "url": "https://www.cathaysite.com.tw/ETF/detail/EEA?tab=etf3",
       "source": "MoneyDJ"
     },
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "holdings_count": 54,
     "summary": {
       "added": 0,
       "removed": 0,
-      "increased": 3,
-      "decreased": 2
+      "increased": 0,
+      "decreased": 0
     },
     "top_holdings": [
       {
@@ -108,41 +85,7 @@
         "rank": 3
       }
     ],
-    "top_movers": [
-      {
-        "fund_id": "00400A",
-        "stock_code": "3596",
-        "stock_name": "智易",
-        "weight": "1.030%",
-        "shares": 1204000.0,
-        "shares_diff": 329000.0,
-        "diff_lots": 329,
-        "change_rate": 37.6,
-        "change_type": "increased"
-      },
-      {
-        "fund_id": "00400A",
-        "stock_code": "2379",
-        "stock_name": "瑞昱",
-        "weight": "1.980%",
-        "shares": 543000.0,
-        "shares_diff": 262000.0,
-        "diff_lots": 262,
-        "change_rate": 93.24,
-        "change_type": "increased"
-      },
-      {
-        "fund_id": "00400A",
-        "stock_code": "5536",
-        "stock_name": "聖暉*",
-        "weight": "1.020%",
-        "shares": 331000.0,
-        "shares_diff": 80000.0,
-        "diff_lots": 80,
-        "change_rate": 31.87,
-        "change_type": "increased"
-      }
-    ]
+    "top_movers": []
   },
   {
     "fund": {
@@ -152,13 +95,13 @@
       "url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23#stockhold",
       "source": "FH API"
     },
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "holdings_count": 50,
     "summary": {
       "added": 0,
       "removed": 0,
-      "increased": 5,
-      "decreased": 2
+      "increased": 0,
+      "decreased": 0
     },
     "top_holdings": [
       {
@@ -186,40 +129,6 @@
         "rank": 3
       }
     ],
-    "top_movers": [
-      {
-        "fund_id": "00991A",
-        "stock_code": "2542",
-        "stock_name": "興富發建",
-        "weight": "0.028%",
-        "shares": 400000.0,
-        "shares_diff": -2100000.0,
-        "diff_lots": -2100,
-        "change_rate": -84.0,
-        "change_type": "decreased"
-      },
-      {
-        "fund_id": "00991A",
-        "stock_code": "2313",
-        "stock_name": "華通電腦",
-        "weight": "2.297%",
-        "shares": 6500000.0,
-        "shares_diff": 500000.0,
-        "diff_lots": 500,
-        "change_rate": 8.33,
-        "change_type": "increased"
-      },
-      {
-        "fund_id": "00991A",
-        "stock_code": "8046",
-        "stock_name": "南亞電路",
-        "weight": "2.339%",
-        "shares": 2500000.0,
-        "shares_diff": -400000.0,
-        "diff_lots": -400,
-        "change_rate": -13.79,
-        "change_type": "decreased"
-      }
-    ]
+    "top_movers": []
   }
 ]
